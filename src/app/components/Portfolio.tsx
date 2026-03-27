@@ -123,7 +123,16 @@ export function Portfolio() {
 
                     <div className="text-center">
                         <p className="text-neutral-400 mb-4">Sẵn sàng tạo mẫu bài review gaming gear theo yêu cầu để chứng minh năng lực</p>
-                        <button className="px-6 py-3 bg-emerald-600 rounded-lg font-semibold text-white hover:bg-emerald-700 transition-all duration-300">Liên hệ để nhận writing sample</button>
+                        <button
+                            onClick={() => {
+                                const contactElement = document.getElementById('contact');
+                                if (contactElement) {
+                                    contactElement.scrollIntoView({ behavior: 'smooth' });
+                                }
+                            }}
+                            className="px-6 py-3 bg-emerald-600 rounded-lg font-semibold text-white hover:bg-emerald-700 transition-all duration-300">
+                            Liên hệ để nhẫn writing sample
+                        </button>
                     </div>
                 </div>
 
